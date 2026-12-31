@@ -1,0 +1,8 @@
+`verilator_config
+public_flat_rd -module "core" -var "stall_all"
+public_flat_rd -module "core" -var "cf_resolved"
+public_flat_rd -module "core" -var "ex_jb_taken"
+public_flat_rd -module "core" -var "ex_jb_target"
+public_flat_rd -module "core" -var "ex_pc"
+public_flat_rd -module "core" -var "flush_id_ex"
+public_flat_rd -module "core" -var "ex_redirect"
