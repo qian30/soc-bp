@@ -1,4 +1,4 @@
-# 期中專題：分支預測（Branch Prediction）
+# Branch Prediction
 
 RV32I 五級管線 CPU，加上資料轉發（forwarding）與動態分支預測。以 SystemVerilog 撰寫，用 Verilator 模擬。
 
